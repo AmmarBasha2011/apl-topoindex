@@ -3,7 +3,7 @@
  "package": "topoindex",
  "version": "1.0.0",
  "title": "مكتبة topoindex للغة APL",
- "description": "مكتبة topoindex للغة APL. كلمات عربية للغة APL تلف حزمة topoindex.",
+ "description": "حساب المؤشّرات الطوبولوجية من صيغ SMILES بأسماء عربية: الرسوم والمؤشّرات.",
  "entry": "topoindex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
